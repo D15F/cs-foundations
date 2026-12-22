@@ -34,6 +34,7 @@ Write each prediction before you run `snippets.js`. Then fill in the actual outp
 **Actual output:** [1, "0", "false"]
 
 **Why:** 1 is a truthy value, any string with a character is treated as truth, even if it contains falsy values. Empty objects and the reserved keywords (false, null, undefined, NaN) are treated as falsy.
+updated understanding: all empty objects and arrayrs are treated as true
 
 ## 5
 
@@ -42,6 +43,9 @@ Write each prediction before you run `snippets.js`. Then fill in the actual outp
 **Actual output:** [true, true, true, true, false]
 
 **Why:** Empty objects are considered falsy, not sure why [] == ![] is true if !negated the value of things, is it that it is only treated as negation if it prefixes "=="? strings with no characters are treated as falsy and vice versa. Space characters are treated as falsy, and null is its own type and value.
+new understanding: empty objects are true
+[] -> true
+![] -> !true -> false
 [] == false
 prediction: true
 1. false is converted to a number which is 0
