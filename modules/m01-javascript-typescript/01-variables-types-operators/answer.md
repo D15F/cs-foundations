@@ -42,3 +42,12 @@ Write each prediction before you run `snippets.js`. Then fill in the actual outp
 **Actual output:** [true, true, true, true, false]
 
 **Why:** Empty objects are considered falsy, not sure why [] == ![] is true if !negated the value of things, is it that it is only treated as negation if it prefixes "=="? strings with no characters are treated as falsy and vice versa. Space characters are treated as falsy, and null is its own type and value.
+[] == false
+prediction: true
+1. false is converted to a number which is 0
+2. when == compares an object to a non object, it is converted to a primitive, [].toString() is "" (in this example, [] is the non object correct?)
+3. "" converted to a number is 0
+4. 0 == 0 is true
+
+Boolean([])
+empty arrays are truthy so [] converts to true
